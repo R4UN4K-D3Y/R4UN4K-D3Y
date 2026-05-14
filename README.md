@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  2nd year CS undergrad.<br>
+  3rd year CS undergrad.<br>
   Learning DSA, systems fundamentals, and applied security.
 </p>
 
